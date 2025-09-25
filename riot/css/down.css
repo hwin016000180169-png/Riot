@@ -1,0 +1,75 @@
+@import url(../css/font.css);
+body {
+  background: #333;
+}
+
+a {
+  text-decoration: none;
+  color: #000;
+}
+
+li {
+  list-style: none;
+}
+
+.sec1_down .centerbox {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.sec1_down .centerbox .imgbox {
+  width: 1100px;
+  height: 200px;
+  overflow: hidden;
+  margin-top: 100px;
+  position: relative;
+}
+.sec1_down .centerbox .imgbox img {
+  width: 1100px;
+  height: 200px;
+  -o-object-fit: cover;
+     object-fit: cover;
+  -o-object-position: top;
+     object-position: top;
+  opacity: 1;
+}
+
+.sec2 {
+  width: 1100px;
+  margin: 0 auto;
+  border-bottom: 1px solid #D6C190;
+}
+.sec2 .centerbox {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.sec2 .centerbox .titlebox h2 {
+  font-family: "Pretendard";
+  font-weight: 400;
+  color: #D6C190;
+  font-size: 1.5em;
+}
+.sec2 .centerbox .btnbox {
+  display: flex;
+  gap: 15px;
+}
+.sec2 .centerbox .btnbox a {
+  font-size: 1.2em;
+  color: #aa7701;
+  width: 5em;
+  height: 2em;
+  border: 1px solid #000;
+  display: block;
+  background: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.sec3 .centerbox {
+  display: flex;
+  max-width: 1100px;
+  margin: 0 auto;
+  border: 10px solid #961212;
+}/*# sourceMappingURL=down.css.map */

@@ -1,0 +1,50 @@
+//--다운로드 페이지 ----///
+@import url(../css/font.css);
+
+body { background: #333;}
+a { text-decoration: none ; color: #000;}
+li {list-style: none;}
+
+
+.sec1_down {
+    .centerbox{ display: flex; align-items: center; justify-content: center;
+        .imgbox{ width: 1100px; height: 200px; overflow: hidden; margin-top: 100px; position: relative;
+              
+            img{
+                width: 1100px; height: 200px; object-fit: cover ; object-position: top;  opacity:01;
+            }
+           
+
+        }
+    }
+}
+
+
+.sec2 {
+    width: 1100px;  margin: 0 auto; border-bottom: 1px solid #D6C190;
+    .centerbox{
+        display: flex; align-items: center; justify-content: space-between;
+        .titlebox{
+            h2{ font-family: 'Pretendard'; font-weight: 400;  color: #D6C190;  font-size: 1.5em;}
+        }
+        .btnbox{
+              display: flex; gap: 15px;
+            a{
+             font-size: 1.2em; color: #aa7701; width: 5em; height: 2em; border: 1px  solid #000; display: block; background: #fff;display: flex;align-items: center;
+             justify-content: center;
+            }
+        }
+    }
+}
+
+
+.sec3{
+    .centerbox{
+        display: flex; max-width: 1100px; margin: 0 auto; border: 10px solid #961212;
+        .part1{}
+        .part2{}
+        .part3{}
+
+    }
+}
+
