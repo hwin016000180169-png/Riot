@@ -16,6 +16,10 @@
     box-shadow: inset 0 4px 0 #ffffff, 0 0 15px rgba(255, 255, 255, 0.5);
   }
 }
+.mo_secbox {
+  display: none;
+}
+
 .mo_nav {
   display: none;
 }
@@ -251,7 +255,7 @@ a {
   margin-left: 26px;
 }
 .visual .textbox .btn {
-  font-size: 18px;
+  font-size: clamp(14px, 1.8vw, 18px);
   padding: 15px 26px;
   background: #D6C190;
   color: #272727;
@@ -403,7 +407,7 @@ a {
 }
 .login_xp form p {
   color: #fff;
-  font-size: 16px;
+  font-size: clamp(13px, 1.6vw, 16px);
   font-family: "Pretendard";
   font-weight: 400;
 }
@@ -479,7 +483,7 @@ a {
   margin-top: 46px;
 }
 .section_box .section1 .centerbox .textbox .section1_btn a.btn_play {
-  font-size: 18px;
+  font-size: clamp(14px, 1.8vw, 18px);
   font-family: "Pretendard";
   font-weight: 500;
   background: #D6C190;
@@ -532,7 +536,7 @@ a {
 }
 .section_box .section1 .centerbox .textbox .positionicon ul li p {
   color: #333;
-  font-size: 18px;
+  font-size: clamp(14px, 1.8vw, 18px);
   font-family: "Pretendard";
   font-weight: 500;
 }
@@ -566,7 +570,7 @@ a {
 .section_box .section1 .centerbox .part1_slidebox {
   margin-left: 40px;
   width: calc(100% - 610px + (100vw - 100%) / 2);
-  font-size: 18px;
+  font-size: clamp(14px, 1.8vw, 18px);
   flex-shrink: 0;
 }
 .section_box .section1 .centerbox .part1_slidebox .swiper-slide {
@@ -628,7 +632,7 @@ a {
 }
 .section_box .section2 .centerbox .contentbox .cont1 .title {
   display: inline;
-  font-size: 16px;
+  font-size: clamp(13px, 1.6vw, 16px);
   color: #D6C190;
   margin-left: 15px;
   font-family: "Pretendard";
@@ -653,7 +657,8 @@ a {
   margin-top: 9px;
   font-size: 13px;
   margin-left: 15px;
-  font-family: "" Pretendard ";font-weight: 300;";
+  font-family: "Pretendard";
+  font-weight: 300;
 }
 .section_box .section2 .centerbox .contentbox .cont2:hover {
   transform: scale(1.1);
@@ -672,7 +677,7 @@ a {
 }
 .section_box .section2 .centerbox .contentbox .cont2 .title {
   display: inline;
-  font-size: 16px;
+  font-size: clamp(13px, 1.6vw, 16px);
   color: #D6C190;
   margin-left: 15px;
   font-family: "Pretendard";
@@ -716,7 +721,7 @@ a {
 }
 .section_box .section2 .centerbox .contentbox .cont3 .title {
   display: inline;
-  font-size: 16px;
+  font-size: clamp(13px, 1.6vw, 16px);
   color: #D6C190;
   margin-left: 15px;
   font-family: "Pretendard";
@@ -777,7 +782,7 @@ a {
 }
 .section_box .section2 .centerbox .titlebox .link {
   display: flex;
-  font-size: 16px;
+  font-size: clamp(13px, 1.6vw, 16px);
   font-family: "Pretendard";
   font-weight: 700;
   gap: 15px;
@@ -872,7 +877,7 @@ a {
 }
 .section3 .centerbox .contentbox1 .titlebox p {
   color: #fff;
-  font-size: 18px;
+  font-size: clamp(14px, 1.8vw, 18px);
   margin-top: 15px;
 }
 .section3 .centerbox .contentbox1 .s3tb1 .fakep {
@@ -924,7 +929,7 @@ a {
 .section3 .contentbox2 .prv .prv_0 p {
   margin-top: 20px;
   color: #fff;
-  font-size: 16px;
+  font-size: clamp(13px, 1.6vw, 16px);
 }
 .section3 .contentbox2 .textbox {
   text-align: center;
@@ -945,7 +950,7 @@ a {
   margin-bottom: 30px;
 }
 .section3 .contentbox2 .textbox a {
-  font-size: 18px;
+  font-size: clamp(14px, 1.8vw, 18px);
   color: #010D29;
   font-family: "Pretendard";
   font-weight: 500;
@@ -994,7 +999,7 @@ a {
   margin-top: 50px;
 }
 .section4 .btn a {
-  font-size: 18px;
+  font-size: clamp(14px, 1.8vw, 18px);
   color: #010D29;
   font-family: "Pretendard";
   font-weight: 500;
@@ -1115,13 +1120,13 @@ a {
 }
 .section4 .centerbox a h3 {
   margin-top: 20px;
-  font-size: 16px;
+  font-size: clamp(13px, 1.6vw, 16px);
   font-family: "Pretendard";
   font-weight: 700;
 }
 .section4 .centerbox a p {
   margin-top: 10px;
-  font-size: 16px;
+  font-size: clamp(13px, 1.6vw, 16px);
 }
 .section4 .centerbox a p span {
   font-family: "Pretendard";
@@ -1146,7 +1151,7 @@ footer .textwrap {
   justify-content: center;
 }
 footer .textwrap p {
-  font-size: 16px;
+  font-size: clamp(13px, 1.6vw, 16px);
 }
 
 .sec1_down .centerbox {
@@ -1196,6 +1201,16 @@ footer .textwrap p {
     justify-content: center;
     margin-top: 50px;
   }
+  .mo_login {
+    font-family: serif;
+    width: 20px;
+    height: 20px;
+    border: 1px solid #fff;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 50%;
+  }
 }
 @media screen and (max-width: 1350px) {
   .pc_nav {
@@ -1211,13 +1226,13 @@ footer .textwrap p {
   }
   .mo_login {
     font-family: serif;
-    width: 20px;
-    height: 20px;
+    width: 25px;
+    height: 25px;
     border: 1px solid #fff;
-    display: flex;
-    justify-content: center;
-    align-items: center;
+    font-weight: 500;
     border-radius: 50%;
+    font-size: 20px;
+    display: flex;
   }
   iframe {
     width: 100%;
@@ -1300,7 +1315,6 @@ footer .textwrap p {
     position: absolute;
     background: rgba(0, 0, 0, 0.8);
     width: 300px;
-    height: 100%;
     z-index: 9909;
     display: flex;
     flex-direction: column;
@@ -1349,7 +1363,7 @@ footer .textwrap p {
   }
   .mo_menu li a {
     color: #ffffff;
-    font-size: 16px;
+    font-size: clamp(13px, 1.6vw, 16px);
     display: inline-block;
     word-break: keep-all;
     padding: 20px;
@@ -1370,17 +1384,12 @@ footer .textwrap p {
   }
   .section_box .section1 .centerbox .textbox {
     margin-right: 0;
-    transform: scale(0.7);
   }
   .section_box .section1 .centerbox .part1_slidebox .text {
     font-size: 14px;
   }
   .section_box .section1 .centerbox .part1_slidebox {
     transform: scale(1.2);
-  }
-  .section_box .section2 .centerbox .contentbox {
-    transform: scale(0.7);
-    margin-left: 20%;
   }
   .section_box .section2 .centerbox .contentbox .text2 {
     display: none;
@@ -1394,4 +1403,365 @@ footer .textwrap p {
   .section4 .centerbox {
     flex-wrap: nowrap;
   }
+}
+@media screen and (max-width: 435px) {
+  .slide_box {
+    display: none;
+  }
+  .section_box {
+    display: none;
+  }
+  .centerbox {
+    padding: 0 0;
+  }
+  .mo_nav {
+    align-items: center;
+  }
+  .centerbox_visual {
+    display: flex;
+    justify-content: center;
+  }
+  .visual .textbox .btn {
+    margin: 0 auto;
+    margin-top: 1.2rem;
+  }
+  .p_box {
+    margin-top: 200px;
+  }
+  .visual .textbox {
+    top: 50%;
+    left: 50%;
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    justify-content: center;
+    align-items: center;
+    transform: translate(-50%, -50%);
+  }
+  .visual .textbox p {
+    font-size: 2rem;
+    text-align: center;
+    margin-left: 0;
+  }
+  .visual .textbox .visual .textbox img {
+    height: 30%;
+  }
+  .mo_menu {
+    display: none;
+  }
+  .section_box .section1 {
+    padding: 0 0;
+    margin: 0 auto;
+    max-width: 430px;
+    overflow: none;
+  }
+  .section_box .section1 .btn_play {
+    border: 10px solid #fff;
+  }
+  .section_box .section1 .centerbox {
+    margin: 0 auto;
+    padding-top: 100px;
+    width: 100%;
+    max-width: 43rem;
+  }
+  .section_box .section1 .centerbox .textbox {
+    border: 1px solid #000;
+  }
+  .mo_secbox {
+    display: block;
+  }
+  .mo_secbox .mosec1 {
+    width: 100%;
+    background: #fff;
+    padding: 100px 0;
+  }
+  .mo_secbox .mosec1 .cardslide {
+    -o-object-fit: cover;
+       object-fit: cover;
+    padding-top: 30px;
+    display: flex;
+    justify-content: center;
+    position: relative;
+  }
+  .mo_secbox .mosec1 .cardslide p {
+    font-size: 18px;
+    background: #010D29;
+    width: 294px;
+    display: flex;
+    justify-content: start;
+    align-items: center;
+    color: #FBFBFB;
+    padding: 10px 0;
+    padding-left: 20px;
+  }
+  .mo_secbox .mosec1 .cardslide .cardsbtn {
+    position: absolute;
+    z-index: 11;
+    left: 50%;
+    top: 50%;
+    width: 85%;
+    justify-content: space-between;
+    display: flex;
+    transform: translate(-50%, -50%);
+    height: 52px;
+  }
+  .mo_secbox .mosec1 .part1 {
+    text-align: center;
+  }
+  .mo_secbox .mosec1 .part1 .textbox p {
+    font-size: 16px;
+    font-family: "Pretendard";
+    font-weight: 400;
+    margin-top: 20px;
+  }
+  .mo_secbox .mosec1 .part1 p.part1text {
+    font-size: 24px;
+    font-weight: 600;
+  }
+  .mo_secbox .mosec1 .part1 .slidebox {
+    display: flex;
+    justify-content: center;
+    padding-top: 30px;
+    width: 170px;
+    margin: 0 auto;
+    overflow: hidden;
+    position: relative;
+    cursor: grab;
+    -webkit-overflow-scrolling: touch;
+  }
+  .mo_secbox .mosec1 .part1 .slidebox p {
+    font-size: 14px;
+    font-weight: 500;
+    font-family: "Pretendard";
+  }
+}
+.part2 .conbox {
+  background: #010D29;
+  width: 320px;
+  margin-top: 100px;
+  border-radius: 0 110px 0 0;
+  height: 300px;
+  text-align: left;
+}
+.part2 .conbox strong {
+  color: #FBFBFB;
+  font-size: 24px;
+  font-family: "Pretendard";
+  font-weight: 700;
+  display: block;
+  padding-top: 30px;
+  margin-bottom: 20px;
+  text-indent: 20px;
+}
+.part2 .conbox p.con1 {
+  font-size: 20px;
+  font-family: "Prendard";
+  color: #FBFBFB;
+  font-weight: 400;
+  text-indent: 20px;
+  margin-bottom: 10px;
+}
+.part2 .conbox p.con2 {
+  font-size: 17px;
+  color: #D7D7D7;
+  font-family: "Prendard";
+  font-weight: 500;
+  text-indent: 20px;
+  margin-top: 2px;
+}
+.part2 .conbox .con3 {
+  display: flex;
+  gap: 10 px;
+  text-indent: 20px;
+  margin-top: 10px;
+}
+.part2 .conbox .con3 p {
+  color: #D6C190;
+  font-size: 16px;
+  font-weight: 600;
+  font-family: "Prendard";
+}
+
+.part3 {
+  padding-top: 100px;
+}
+.part3 .conbox {
+  background: #010D29;
+  display: flex;
+  justify-content: center;
+  height: 390px;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+.part3 .conbox .imgbox {
+  margin-top: 30px;
+}
+.part3 .conbox .textbox .part3text1 {
+  font-size: 17px;
+  font-family: "Pretendard";
+  font-weight: 500;
+  color: #FBFBFB;
+  padding-bottom: 10px;
+}
+.part3 .conbox .textbox .part3text2 {
+  font-size: 14px;
+  font-family: "Pretendard";
+  font-weight: 400;
+  color: #C0C1C4;
+}
+.part3 .conbox .textbox .title {
+  display: flex;
+  align-items: center;
+  padding: 10px 0;
+}
+.part3 .conbox .textbox .title h3 {
+  color: #D6C190;
+  display: flex;
+  font-size: 16px;
+  font-family: "Pretendard";
+  font-weight: 600;
+}
+.part3 .conbox .textbox .title h3::after {
+  content: "";
+  width: 1px;
+  height: 15px;
+  background: #D6C190;
+  display: inline-block;
+  margin: 0 10px;
+}
+.part3 .conbox .textbox .title p {
+  color: #fff;
+  font-size: 14px;
+  font-family: "Pretendard";
+  font-weight: 300;
+}
+
+.mosec2 {
+  background: url(../images/section3_bg.png);
+  padding: 20px 0;
+}
+.mosec2 .centerbox .conbox .prv {
+  display: flex;
+  justify-content: center;
+  padding-top: 20px;
+  padding-bottom: 20px;
+  color: #fff;
+  gap: 25px;
+}
+.mosec2 .centerbox .conbox .prv .prv_0 {
+  border-radius: 10px;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  flex-grow: 0;
+}
+.mosec2 .centerbox .conbox .prv .prv_0 p {
+  font-size: 14px;
+  margin-top: 10px;
+  font-family: "Pretendard";
+  font-weight: 400;
+}
+.mosec2 .centerbox .conbox .textbox {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.mosec2 .centerbox .conbox .textbox h2 {
+  color: #fff;
+  font-family: "Pretendard";
+  font-weight: 500;
+  font-size: 18px;
+  margin-top: 30px;
+}
+.mosec2 .centerbox .conbox .rline {
+  display: flex;
+  justify-content: center;
+  padding-top: 50px;
+  position: relative;
+}
+.mosec2 .centerbox .conbox .rline .cardsbtn {
+  position: absolute;
+  z-index: 11;
+  left: 50%;
+  top: 50%;
+  width: 100%;
+  justify-content: space-between;
+  display: flex;
+  transform: translate(-50%, -50%);
+  height: 52px;
+}
+.mosec2 .centerbox .conbox .rline .videowrap {
+  width: 300px;
+  height: 300px;
+  border: 3px solid #D6C190;
+  border-radius: 50%;
+  overflow: hidden;
+  display: inline-block;
+  position: relative;
+}
+.mosec2 .centerbox .conbox .rline .videowrap video {
+  position: absolute;
+  width: 300px;
+  height: 300px;
+}
+
+.mosec3 .section4 .btn {
+  margin-top: 100px;
+}
+.mosec3 .cardsbtn {
+  position: absolute;
+  z-index: 11;
+  left: 50%;
+  top: 50%;
+  width: 85%;
+  justify-content: space-between;
+  display: flex;
+  transform: translate(-50%, -50%);
+  height: 52px;
+}
+.mosec3 .section4 .btn a {
+  align-items: center;
+  display: flex;
+  justify-content: center;
+  font-size: 16px;
+}
+.mosec3 .section4 {
+  padding: 0;
+  background: none;
+  background: none;
+}
+.mosec3 .centerbox {
+  background: #091523;
+  width: 100%;
+  padding-bottom: 100px;
+  padding-top: 100px;
+  position: relative;
+}
+.mosec3 .centerbox .cont1 {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  transform: translate(-50%, -50%);
+}
+.mosec3 .centerbox .cont1_2, .mosec3 .centerbox .cont1_3 {
+  display: none;
+}
+
+footer {
+  height: auto;
+  background: #091523;
+}
+footer img {
+  display: none;
+}
+footer p {
+  margin: 0;
+}
+
+footer .centerbox p {
+  margin: 0;
+  text-align: left;
+  text-indent: 30px;
 }/*# sourceMappingURL=main.css.map */
