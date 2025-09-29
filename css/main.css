@@ -1183,7 +1183,6 @@ footer .textwrap p {
   .mo_nav {
     width: 100%;
     display: flex;
-    gap: 100px;
     height: 60px;
   }
   .section1 .btn_box {
@@ -1212,7 +1211,10 @@ footer .textwrap p {
     border-radius: 50%;
   }
 }
-@media screen and (max-width: 1350px) {
+@media screen and (max-width: 1380px) {
+  body {
+    overflow-x: hidden;
+  }
   .pc_nav {
     display: none;
   }
@@ -1222,7 +1224,6 @@ footer .textwrap p {
   .mo_nav {
     display: flex;
     align-items: center;
-    gap: 10px;
   }
   .mo_login {
     font-family: serif;
@@ -1276,7 +1277,7 @@ footer .textwrap p {
     transform: scale(0.9);
   }
 }
-@media screen and (max-width: 1100px) {
+@media screen and (max-width: 1130px) {
   .gnb {
     display: none;
   }
@@ -1322,6 +1323,7 @@ footer .textwrap p {
     transition: 0.3s;
     align-items: start;
     overflow: auto;
+    display: none;
   }
   .mo_menu .hamburger2 {
     width: 20px;
@@ -1396,12 +1398,106 @@ footer .textwrap p {
   }
   .section_box .section2 .centerbox .contentbox .cont1 {
     top: 12%;
+    display: none;
   }
   .section3 .contentbox2 {
     margin-left: 20px;
   }
   .section4 .centerbox {
     flex-wrap: nowrap;
+  }
+}
+@media screen and (max-width: 880px) {
+  .section_box {
+    display: none;
+  }
+  .slide_box {
+    display: none;
+  }
+  .mo_menu {
+    display: none;
+  }
+  .visual .textbox {
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+  .centerbox {
+    padding: 0 0;
+  }
+  .mo_secbox {
+    display: block;
+  }
+  .mosec1 {
+    width: 100%;
+    background: #fff;
+    padding: 100px 0;
+  }
+  .mosec1 .cardslide {
+    -o-object-fit: cover;
+       object-fit: cover;
+    padding-top: 30px;
+    display: flex;
+    justify-content: center;
+    position: relative;
+  }
+  .mosec1 .cardslide p {
+    font-size: 18px;
+    background: #010D29;
+    width: 294px;
+    display: flex;
+    justify-content: start;
+    align-items: center;
+    color: #FBFBFB;
+    padding: 10px 0;
+    padding-left: 20px;
+  }
+  .mosec1 .cardslide .cardsbtn {
+    position: absolute;
+    z-index: 11;
+    left: 50%;
+    top: 50%;
+    width: 55%;
+    justify-content: space-between;
+    display: flex;
+    transform: translate(-50%, -50%);
+    height: 52px;
+  }
+  .mosec1 .part1 {
+    text-align: center;
+  }
+  .mosec1 .part1 .textbox p {
+    font-size: 16px;
+    font-family: "Pretendard";
+    font-weight: 400;
+    margin-top: 20px;
+  }
+  .mosec1 .part1 p.part1text {
+    font-size: 24px;
+    font-weight: 600;
+  }
+  .mosec1 .part1 .slidebox {
+    display: flex;
+    justify-content: center;
+    padding-top: 30px;
+    width: 170px;
+    margin: 0 auto;
+    overflow: hidden;
+    position: relative;
+    cursor: grab;
+    -webkit-overflow-scrolling: touch;
+  }
+  .mosec1 .part1 .slidebox p {
+    font-size: 14px;
+    font-weight: 500;
+    font-family: "Pretendard";
+  }
+  .mosec2 .centerbox .conbox .rline .cardsbtn {
+    max-width: 43rem;
   }
 }
 @media screen and (max-width: 435px) {
